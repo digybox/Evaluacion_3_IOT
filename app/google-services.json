@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "700914906592",
+    "project_id": "eva3versionfinal",
+    "storage_bucket": "eva3versionfinal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700914906592:android:dff1279ed31443e273a785",
+        "android_client_info": {
+          "package_name": "com.ritur.eva3.noticiasapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "700914906592-gntl2c3stvp9t808nbd58pqres2qpgrh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ritur.eva3.noticiasapp",
+            "certificate_hash": "86bc7707e978589e9f5929079b68de63623c4ae9"
+          }
+        },
+        {
+          "client_id": "700914906592-607o14s8jjaeo32oslfpbie2p7l25vfr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyUU9VA0e_dWN8nN5kLJpxdT7kSGvCFUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "700914906592-607o14s8jjaeo32oslfpbie2p7l25vfr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
